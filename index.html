@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VideoStudio — 输入文案，自动生成视频</title>
+<meta name="description" content="VideoStudio 是一款面向中文视频创作者的本地视频制作软件：输入文案，自动找图、动画地图、手绘讲解、数据图表、字幕与配音，一键生成完整视频。">
+<style>
+  :root { --blue:#123a6d; --blue2:#1b4f8a; --accent:#f5b301; --bg:#f4f6fa; --ink:#1c2733; --muted:#5b6b7c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif; color:var(--ink); background:var(--bg); line-height:1.7; }
+  a { color:var(--blue2); }
+  .wrap { max-width:1020px; margin:0 auto; padding:0 20px; }
+  header { background:var(--blue); color:#fff; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; padding:18px 20px; }
+  .logo { font-size:24px; font-weight:700; letter-spacing:1px; }
+  .logo span { color:var(--accent); }
+  nav a { color:#dbe7f5; text-decoration:none; margin-left:22px; font-size:15px; }
+  nav a:hover { color:#fff; }
+  .hero { background:linear-gradient(160deg,#123a6d 0%,#1b4f8a 60%,#2563a8 100%); color:#fff; text-align:center; padding:72px 20px 80px; }
+  .hero h1 { font-size:40px; line-height:1.35; margin-bottom:16px; }
+  .hero h1 em { font-style:normal; color:var(--accent); }
+  .hero p { font-size:18px; color:#dbe7f5; max-width:680px; margin:0 auto 32px; }
+  .cta { display:inline-block; background:var(--accent); color:#231a00; font-weight:700; font-size:18px; padding:14px 42px; border-radius:999px; text-decoration:none; }
+  .cta:hover { filter:brightness(1.05); }
+  .cta-ghost { display:inline-block; margin-left:14px; border:1.5px solid #dbe7f5; color:#fff; font-size:18px; padding:13px 34px; border-radius:999px; text-decoration:none; }
+  section { padding:64px 0; }
+  section h2 { text-align:center; font-size:28px; margin-bottom:12px; }
+  .sub { text-align:center; color:var(--muted); margin-bottom:40px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .card { background:#fff; border-radius:14px; padding:26px 24px; box-shadow:0 6px 20px rgba(18,58,109,.07); }
+  .card h3 { font-size:18px; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:15px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; counter-reset:step; }
+  .step { background:#fff; border-radius:14px; padding:26px 24px; box-shadow:0 6px 20px rgba(18,58,109,.07); }
+  .step .n { display:inline-block; width:36px; height:36px; line-height:36px; text-align:center; border-radius:50%; background:var(--blue); color:#fff; font-weight:700; margin-bottom:12px; }
+  .plans { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .plan { background:#fff; border-radius:14px; padding:30px 24px; text-align:center; box-shadow:0 6px 20px rgba(18,58,109,.07); }
+  .plan.hot { border:2px solid var(--accent); }
+  .plan h3 { font-size:20px; margin-bottom:6px; }
+  .plan .price { font-size:16px; color:var(--muted); margin:14px 0 20px; }
+  .plan ul { list-style:none; text-align:left; color:var(--muted); font-size:15px; margin-bottom:22px; }
+  .plan ul li { padding:4px 0; }
+  .plan ul li::before { content:"✓ "; color:var(--blue2); font-weight:700; }
+  .btn { display:inline-block; background:var(--blue); color:#fff; padding:10px 28px; border-radius:999px; text-decoration:none; font-weight:700; }
+  .btn:hover { background:var(--blue2); }
+  .note { background:#fff; border-left:4px solid var(--accent); border-radius:8px; padding:18px 22px; color:var(--muted); font-size:15px; max-width:760px; margin:0 auto; }
+  .agent { text-align:center; }
+  .agent p { color:var(--muted); margin-bottom:20px; }
+  footer { background:#0d2b52; color:#9fb4cc; text-align:center; padding:28px 20px; font-size:14px; }
+  footer a { color:#dbe7f5; }
+  @media (max-width:720px) {
+    .grid, .steps, .plans { grid-template-columns:1fr; }
+    .hero h1 { font-size:30px; }
+    nav a { margin-left:12px; }
+    .cta-ghost { margin-left:0; margin-top:12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Video<span>Studio</span></div>
+    <nav>
+      <a href="#features">功能</a>
+      <a href="#how">使用方法</a>
+      <a href="#plans">租期</a>
+      <a href="#agent">代理招募</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>输入文案，<em>自动生成视频</em></h1>
+  <p>VideoStudio 是面向中文视频创作者的本地视频制作软件：写好文案，软件自动找图、配地图动画、手绘讲解、数据图表、字幕与配音，帮你把一篇文章变成一支完整视频。</p>
+  <a class="cta" href="#plans">立即了解租期</a>
+  <a class="cta-ghost" href="#features">看看能做什么</a>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <h2>一支视频，需要的它都有</h2>
+    <p class="sub">不用学剪辑，不用东拼西凑找素材，文案进来、成片出去。</p>
+    <div class="grid">
+      <div class="card"><h3>🎬 文案一键成片</h3><p>粘贴文案、导入配音，自动分镜、自动配图、自动生成字幕，全程中文界面。</p></div>
+      <div class="card"><h3>🗺️ 动画地图</h3><p>领土变化、行军路线、年份跳变、地点标注，历史解说的主舞台就是一张会动的地图。</p></div>
+      <div class="card"><h3>✏️ 手绘讲解</h3><p>AI 手绘风格配图与逐笔描画的手绘动画，把难讲清楚的道理画出来。</p></div>
+      <div class="card"><h3>📊 数据图表</h3><p>折线图、柱状图、数字滚动、时间线，数字变化看得见，知识科技类节目尤其好用。</p></div>
+      <div class="card"><h3>🎭 节目类型 × 画面风格</h3><p>新闻、科技、知识、历史、搞笑等多种节目类型，搭配正经配图、不正经配图、手绘讲解、混合四种画面风格。</p></div>
+      <div class="card"><h3>🔤 字幕与配音</h3><p>多种字幕样式可选，支持简繁转换；可导入自己的配音，也可自动生成旁白。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="background:#fff;">
+  <div class="wrap">
+    <h2>三步，做出一支视频</h2>
+    <p class="sub">从文案到成片，不用再为找图、排版、加字幕来回折腾。</p>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>写文案</h3><p>把文案粘贴进来，选好节目类型和画面风格，导入配音或自动生成旁白。</p></div>
+      <div class="step"><span class="n">2</span><h3>看分镜</h3><p>软件自动拆好分镜、配好画面，先看分镜表确认，不满意单镜可换图、换来源。</p></div>
+      <div class="step"><span class="n">3</span><h3>出成片</h3><p>一键渲染，生成高清视频。本地运行，断点可续做，素材版权有台账可查。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <h2>租期方案</h2>
+    <p class="sub">按租期使用，到期续费即可继续用。本地软件，装在自己的电脑上。</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>月租</h3>
+        <p class="price">价格即将公布</p>
+        <ul><li>全部功能可用</li><li>按月续费，灵活</li><li>适合先试用体验</li></ul>
+        <a class="btn" href="#">了解月租</a>
+      </div>
+      <div class="plan hot">
+        <h3>半年租</h3>
+        <p class="price">价格即将公布</p>
+        <ul><li>全部功能可用</li><li>一次开通半年</li><li>适合稳定创作</li></ul>
+        <a class="btn" href="#">了解半年租</a>
+      </div>
+      <div class="plan">
+        <h3>年租</h3>
+        <p class="price">价格即将公布</p>
+        <ul><li>全部功能可用</li><li>一次开通一年</li><li>长期使用更划算</li></ul>
+        <a class="btn" href="#">了解年租</a>
+      </div>
+    </div>
+    <br>
+    <div class="note">系统要求：Windows 10 / 11，本地运行。购买与授权方式请通过购买页联系客服咨询。</div>
+  </div>
+</section>
+
+<section id="agent" style="background:#fff;">
+  <div class="wrap agent">
+    <h2>代理招募中</h2>
+    <p>想和 VideoStudio 一起把这款软件推荐给更多创作者吗？代理招募正在进行，详情请通过购买页联系客服咨询。</p>
+    <a class="btn" href="#">咨询成为代理</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 VideoStudio · 本地视频制作软件</p>
+  <p>购买与客服请通过购买页联系。</p>
+</footer>
+
+</body>
+</html>
